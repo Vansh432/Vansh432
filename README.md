@@ -8,7 +8,7 @@
 
 <h1>VANSHDEEP ARYA</h1>
 
-<h3>Full Stack Developer | MERN | AWS | DevOps | System Design</h3>
+<h3>Full Stack Developer | RAG | AWS | DevOps | System Design</h3>
 
 <img src="https://img.shields.io/badge/3%2B-Years%20Experience-102B46?style=flat-square" alt="3+ years experience" />
 <img src="https://img.shields.io/badge/650%2B-DSA%20Problems-102B46?style=flat-square" alt="650+ DSA problems" />
