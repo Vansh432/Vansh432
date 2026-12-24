@@ -43,7 +43,7 @@
 I'm a Software Engineer with **3+ years of experience** building full-stack applications, scalable backend systems, and production-ready software.
 
 - ⚡ Backend engineering and REST API development
-- 🚀 Performance optimization using Redis and clustering
+- 🚀 Performance optimisation using Redis and clustering
 - ☁️ Cloud infrastructure and automated CI/CD
 - 🔐 API security, authentication, and application reliability
 - 🧠 System design and AI-assisted development
